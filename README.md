@@ -1,3 +1,5 @@
+
+
 # beyond-miniqmt
 
 > 超越 MiniQMT：QMT（迅投）内部函数外部调用方法与自动化交易实践。
@@ -65,7 +67,7 @@ CREATE TABLE trade_stock_daily (
 1. 在 QMT 中打开“策略开发”或“模型交易”，新建一个 Python 模型；
 2. 将 `行情数据采集.py` 的内容粘贴进去（注意保持 `#coding:gbk` 头）；
 3. 修改 `STOCK_LIST`、`START_TIME`、`END_TIME` 以及 MySQL 配置；
-4. 运行策略，观察日志中的写入结果。
+4. 运行策略，脚本会在 `init(C)` 中完成数据下载与 MySQL 写入，观察日志中的写入结果。
 
 ## 依赖
 
